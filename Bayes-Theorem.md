@@ -76,4 +76,7 @@ Now, we can solve for the probability of actually having the disease, which in t
 
 
 # References
-https://en.wikipedia.org/wiki/Chain_rule_(probability)
+https://en.wikipedia.org/wiki/Chain_rule_(probability)  
+Some examples of mis-diagnosis:  
+https://www.newsnationnow.com/danabramslive/mom-chemotherapy-cancer-misdiagnosis/  
+https://nypost.com/2018/08/22/man-misdiagnosed-with-cancer-sues-after-planning-funeral/
